@@ -1,0 +1,21 @@
+# Build directories
+build/
+
+# CMake output
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Compiled outputs
+*.o
+*.so
+*.a
+*.bc
+
+# Editor and OS junk
+.vscode/
+.idea/
+.DS_Store
+
+# gemini file obv
+GEMINI.md
